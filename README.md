@@ -18,7 +18,7 @@ Each exercise is structured to provide hands-on experience with HTML, CSS, and B
 1. Clone the repository to your local machine
 
 ```sh
-git clone https://github.com/Helekin/bootstrapv4-02-projects-collection.git
+git clone https://github.com/Helekin/bootstrapv5-02-projects-collection.git
 ```
 
 ## License
